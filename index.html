@@ -1,0 +1,152 @@
+<!DOCTYPE html> 
+<html lang="ru">
+     <head>
+         <meta charset="UTF-8"> 
+         <title>Путешествие в горы: репортаж</title> 
+         <style> 
+         :root { 
+            --accent: #9CA764; 
+            --bg: #F1E8C7; 
+            --text: #222; 
+            --muted: #555;
+         }
+
+            body {
+                margin: 0;
+                font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; 
+                background: var(--bg);
+                color: var(--text);
+                color: var(--text);
+                line-height: 1.6;
+            }
+
+            .container {
+                max-width: 900px;
+                margin: 0 auto;
+                padding: 2rem 1.5rem;
+            }
+            header {
+                text-align: center;
+                padding-bottom: 2rem;
+                border-bottom: 3px solid var(--accent);
+                margin-bottom: 2rem;
+            }
+            h1 {
+                font-size: 2.4rem;
+                margin: 0;
+                color: var(--accent);
+            }
+            .lead {
+                font-style: italic;
+                font-size: 1.1rem;
+                color: var(--muted); 
+                max-width: 600px; 
+                margin: 1rem auto 0;
+            }
+            article { 
+            display: grid; 
+            gap: 2rem;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .photo:hover img {
+            transform: scale(1.05);
+        }
+
+        figcaption {
+            text-align: center;
+            font-size: 0.9rem; 
+            color: var(--muted);
+            padding: 0.75rem;
+            background: rgba(255,255,255,0.8);
+        }
+
+        section {
+            background: white; 
+            padding: 1.5rem;
+            border-radius: 12px; 
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
+        }
+        
+        h2 {
+            color: var(--accent);
+            border-left: 5px solid var(--accent);
+            padding-left: 0.75rem; 
+            margin-top: 0;
+        }
+
+        p { 
+            margin: 0.75rem 0; 
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            font-size: 0.9rem;
+            color: var(--muted);
+            border-top: 2px solid var(--accent);
+            margin-top: 3rem;
+        }
+        </style>
+        </head> 
+        <body> 
+            <div class="container"> 
+                <header> 
+                    <h1>Путешествие в горы как способ отдыха и перезагрузки</h1>
+                    <p class="lead">От городского шума к чистым вершинам: почему горы лечат лучше любого курорта.</p> 
+                </header>
+
+                <article> 
+                 <section>
+                    <figure class="photo"><img  src="images/IMG_8087.JPG"alt="Горный пейзаж с зелёными склонами и снежниками"></figure>
+                    <figcaption>Зелёные склоны и остатки снега у подножия вершин — типичный летний вид в горах.</figcaption> 
+                 </section>
+                </section>
+
+                <section>
+                     <h2>Зачем ехать в горы</h2>
+                     <p>В современном мире, где повседневная жизнь наполнена работой, учёбой и постоянной спешкой, всё больше людей выбирают путешествия как способ отдохнуть и восстановить силы. Одним из наиболее привлекательных направлений становится отдых в горах. Он позволяет не только сменить привычную обстановку, но и отвлечься от городского шума, насладиться природой и провести время вдали от повседневных забот.</p>
+                     <p>Горные путешествия подходят для разных видов отдыха. Любители активного времяпрепровождения могут отправиться в пешие походы, покататься на лыжах и сноубордах, исследовать горные тропы и посещать природные достопримечательности. Для тех, кто предпочитает спокойный отдых, горы предлагают возможность наслаждаться живописными пейзажами, гулять на свежем воздухе, отдыхать в уютных гостиницах и проводить время с близкими.</p> 
+                </section>
+
+                <section>
+                    <figure class="photo"><img src="images/IMG_8086.JPG" alt="Турист отдыхает у палатки на фоне заснеженных гор" id="01a2ac67-878f-7837-b526-44f4f1bebc32"></figure> 
+                    <figcaption>Привал у палатки: момент тишины перед новым подъёмом.</figcaption>
+                </section>
+
+                <section>
+                    <h2>Природа, которая перезагружает</h2>
+                    <p>Особую привлекательность горным путешествиям придают природные ландшафты. Высокие вершины, густые леса, горные реки и чистый воздух создают атмосферу, которая помогает отвлечься от привычного ритма жизни. Даже непродолжительная поездка может стать возможностью эмоционально перезагрузиться и получить новые впечатления.</p>
+                    <p>Кроме того, путешествия в горы позволяют открыть для себя новые места, познакомиться с местной культурой и попробовать традиционную кухню. Каждая поездка становится небольшим приключением, которое объединяет отдых, познание окружающего мира и новые знакомства.</p> 
+                </section>
+
+                <section>
+                    <figure class="photo"><img src="images/IMG_8083.JPG" alt="Трое друзей делают селфи на вершине горы" id="01a2ac67-9036-7b9d-b334-7798c461b675"></figure>
+                    <figcaption>На вершине: команда, дошедшая до цели вместе.</figcaption>
+                </section>
+
+               <section>
+                <figure class="photo"><img src="images/IMG_8082.JPG" alt="Вид с каменистого гребня на долину и облака" id="01a2ac67-906d-7129-8623-ff1cb2757eb9"></figure>
+                <figcaption>Каменистый гребень и море облаков внизу — награда за подъём.</figcaption> 
+               </section> 
+
+               <section>
+                <figure class="photo"><img src="images/IMG_8085.JPG" alt="Молодой человек в солнцезащитных очках сидит в кресле" id="01a2ac67-921d-7b5d-8790-0a595e84c8bf"></figure>
+                <figcaption>После похода: заслуженный отдых и чувство выполненного долга.</figcaption> 
+               </section>
+
+               <section> 
+                <figure class="photo"></figure>
+
+
+
+
+
+                
+
